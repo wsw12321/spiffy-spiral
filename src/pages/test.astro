@@ -1,0 +1,25 @@
+---
+// 1. 组件脚本区 (Code Fence)
+// 在这三条短横线之间写的全是服务器端 JavaScript (或 TS)。
+// 这些代码只会构建时运行，不会发送到浏览器！
+
+const pageTitle = "我的测试页面";
+const items = ["苹果", "香蕉", "橙子"];
+const showList = true;
+---
+
+<html>
+  <body>
+    <h1>{pageTitle}</h1>
+    
+    <p>我在学习 Astro！</p>
+
+    {showList && <p>这是我的水果列表：</p>}
+
+    <ul>
+      {items.map((item) => (
+        <li>{item}</li>
+      ))}
+    </ul>
+  </body>
+</html>
