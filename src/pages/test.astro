@@ -5,17 +5,17 @@
 
 const pageTitle = "我的测试页面";
 const items = ["苹果", "香蕉", "橙子"];
-const showList = true;
 ---
 
 <html>
+  <head>
+    <meta charset="utf-8" />
+    <title>{pageTitle}</title>
+  </head>
+  
   <body>
     <h1>{pageTitle}</h1>
-    
-    <p>我在学习 Astro！</p>
-
-    {showList && <p>这是我的水果列表：</p>}
-
+    <p>现在中文应该正常显示了！</p>
     <ul>
       {items.map((item) => (
         <li>{item}</li>
