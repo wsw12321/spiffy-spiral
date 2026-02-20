@@ -5,4 +5,4 @@ title: '我的第一篇博客'
 
 # 大家好
 
-这是通过 Markdown 渲染的页面。
+欢迎访问[我的 GitHub 主页](https://github.com/)。
